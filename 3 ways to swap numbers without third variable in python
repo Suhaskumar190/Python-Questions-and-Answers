@@ -1,0 +1,17 @@
+a = 5 #First method
+b = 10
+a, b = b, a
+
+a = 5 # Second method
+b = 10
+
+a = a + b  
+b = a - b  
+a = a - b  
+
+a = 5  #Third method  
+b = 10     
+
+a = a ^ b  
+b = a ^ b  
+a = a ^ b 
