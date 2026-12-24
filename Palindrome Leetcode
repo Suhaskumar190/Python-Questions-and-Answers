@@ -1,0 +1,11 @@
+def palindrome(x):
+    if x < 0 or (x==0 and x/10 == 0):
+        return false
+    h = 0
+    while x > h:
+        h = h*10 + (x%10)
+        x = x//10
+
+    if x == h:
+        print("the num is palindrome.")
+    else: print("the num is not a palindrome")
